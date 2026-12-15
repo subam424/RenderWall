@@ -1,0 +1,19 @@
+[project]
+name = "renderwall"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Subam Luitel", email = "subams297@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pyobjc-framework-cocoa>=13.1",
+]
+
+[project.scripts]
+renderwall = "renderwall:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
