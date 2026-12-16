@@ -1,2 +1,5 @@
-def main() -> None:
-    print("Hello from renderwall!")
+from .app import run
+
+def main():
+    run()
+    
