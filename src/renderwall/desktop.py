@@ -35,7 +35,7 @@ class DesktopWindowController:
             | NSWindowCollectionBehaviorIgnoresCycle
         )
 
-        self.window.setIgnoresMouseEVents_(True)
+        self.window.setIgnoresMouseEvents_(True)
         self.window.setHasShadow_(False)
 
         self.window.setOpaque_(True)
