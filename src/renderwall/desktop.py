@@ -12,7 +12,7 @@ from Quartz import CGWindowLevelForKey, kCGDesktopWindowLevelKey
 
 class DesktopWindowController:
     def __init__(self):
-        self.windwo = None
+        self.window = None
 
     def setup(self):
         screen = NSScreen.mainScreen()
@@ -47,3 +47,5 @@ class DesktopWindowController:
     def update_frame(self):
         if self.window and NSScreen.mainScreen():
             self.window.setFrame_display_(NSScreen.mainScreen().frame, True)
+
+        
