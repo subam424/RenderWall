@@ -4,9 +4,9 @@ from AppKit import (
     NSColor,
     NSBorderlessWindowMask,
     NSBackingStoreBuffered,
-    NSWindowCollectionBehaviourCanJoinAllSpaces,
-    NSWindowCollectionBehaviourStationary,
-    NSWindowCollectionBehaviourIgnoresCycle,
+    NSWindowCollectionBehaviorCanJoinAllSpaces,
+    NSWindowCollectionBehaviorStationary,
+    NSWindowCollectionBehaviorIgnoresCycle,
 )
 from Quartz import CGWindowLevelForKey, kCGDesktopWindowLevelKey
 
@@ -29,10 +29,10 @@ class DesktopWindowController:
         desktop_level = CGWindowLevelForKey(kCGDesktopWindowLevelKey)
         self.window.setLevel_(desktop_level+1)
 
-        self.window.setCollectionBehaviour_(
-            NSWindowCollectionBehaviourCanJoinAllSpaces
-            | NSWindowCollectionBehaviourStationary
-            | NSWindowCollectionBehaviourIgnoresCycle
+        self.window.setCollectionBehavior_(
+            NSWindowCollectionBehaviorCanJoinAllSpaces
+            | NSWindowCollectionBehaviorStationary
+            | NSWindowCollectionBehaviorIgnoresCycle
         )
 
         self.window.setIgnoresMouseEVents_(True)
